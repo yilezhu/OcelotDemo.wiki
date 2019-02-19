@@ -1,3 +1,15 @@
+教程已经移到博客园（cnblog）里面，下面是目录(menu)
+## Ocelot简易教程目录
+1. [Ocelot简易教程（一）之Ocelot是什么](https://www.cnblogs.com/yilezhu/p/9557375.html)
+2. [Ocelot简易教程（二）之快速开始1](https://www.cnblogs.com/yilezhu/p/9563188.html)
+3. [Ocelot简易教程（二）之快速开始2](https://www.cnblogs.com/yilezhu/p/9638417.html)
+4. [Ocelot简易教程（三）之主要特性及路由详解](https://www.cnblogs.com/yilezhu/p/9664977.html)
+5. [Ocelot简易教程（四）之请求聚合以及服务发现](https://www.cnblogs.com/yilezhu/p/9695639.html)
+6. [Ocelot简易教程（五）之集成IdentityServer认证以及授权](https://www.cnblogs.com/yilezhu/p/9807125.html)
+7. [Ocelot简易教程（六）之重写配置文件存储方式并优化响应数据](https://www.cnblogs.com/yilezhu/p/9839863.html)
+8. [Ocelot简易教程（七）之配置文件数据库存储插件源码解析](https://www.cnblogs.com/yilezhu/p/9852711.html)
+
+
 # Ocelot简易教程(一)Ocelot是什么
 简单的说Ocelot是一个用.NET Core实现并且开源的API网关技术。
 可能你又要问了，什么是API网关技术呢？Ocelot又有什么特别呢？我们又该如何集成到我们的asp.net core程序中呢？
